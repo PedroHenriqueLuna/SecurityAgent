@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
@@ -141,3 +142,6 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+=======
+# CyberSecurityAgent
+>>>>>>> 2d376ba4342e90aa4650e223a62561150e260385
